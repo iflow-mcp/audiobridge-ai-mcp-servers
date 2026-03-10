@@ -1,0 +1,6 @@
+[2026-03-10 15:19:41] [INFO] 开始分析项目: audiobridge-ai/mcp-servers
+[2026-03-10 15:19:45] [INFO] 项目语言类型: nodejs
+[2026-03-10 15:19:47] [INFO] 项目分析完成: MCP服务端项目，支持stdio协议，内容合规
+[2026-03-10 15:20:02] [INFO] 包名: @iflow-mcp/audiobridge-ai-plaud-mcp-server
+[2026-03-10 15:20:08] [INFO] 开始本地测试
+[2026-03-10 15:20:14] [INFO] 本地测试成功，发现4个工具: plaud_list_files, plaud_get_file_data, plaud_get_file_audio, plaud_auth_browser
